@@ -102,13 +102,18 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 * Desenvolupament utilitza Trello per als projectes, sense integració amb contractes ni facturació.  
 * L’Administració treballa amb un programari comptable local que no es comunica amb altres departaments.
 
+---
+
 2. Quins problemes podrien sorgir per utilitzar eines no integrades?
 
-**Resposta:** 
-  
+**Resposta:** El que pot passar és que la informació que es vagi posant o editant no s’editi a tots els llocs i acabi perdent-se o quedi desactualitzada. També pot passar que algú d’un altre departament intenti veure el treball d’algú altre i no pugui perquè els documents no estan interconnectats.
+
+___
+
 3. Quins processos s’estan gestionant per separat en diversos departaments i podrien beneficiar-se d’una gestió integrada?  
 
 **Resposta:** 
+  ___
   
 4. Quines conseqüències pot tenir aquesta situació si l’empresa continua creixent? 
 
