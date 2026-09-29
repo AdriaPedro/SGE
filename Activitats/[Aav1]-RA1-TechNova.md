@@ -66,9 +66,9 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 
 **Tipus d’empresa:**
 
-[ ] Societat Limitada (S.L.)
-[ ] Societat Anònima (S.A.)
-[X] Altres: Societat Col·lectiva
+[ ] Societat Limitada (S.L.)  
+[ ] Societat Anònima (S.A.)  
+[X] Altres: Societat Col·lectiva  
 
 **Justificació:** Són dues persones que comparteixen la responsabilitat de l’empresa.
 
