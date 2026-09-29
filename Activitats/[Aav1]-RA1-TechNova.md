@@ -74,18 +74,18 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 
 **Classificació per mida:**
 
-[ ] Microempresa 
-[X] Petita empresa 
-[ ] Mitjana empresa 
-[ ] Gran empresa 
+[ ] Microempresa  
+[X] Petita empresa  
+[ ] Mitjana empresa  
+[ ] Gran empresa  
 
 **Justificació:** Perquè està en el rang d’entre 10 i 49 treballadors.
 
 **Tipus de servei:**
 
-[X] B2B 
-[ ] B2C 
-[ ] B2G 
+[X] B2B  
+[ ] B2C  
+[ ] B2G  
 
 **Justificació:** És una empresa que fa software per a altres empreses.
 
