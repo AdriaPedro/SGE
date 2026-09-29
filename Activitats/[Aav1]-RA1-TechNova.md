@@ -62,34 +62,32 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 * Desenvolupament utilitza Trello per als projectes, sense integració amb contractes ni facturació.  
 * L’Administració treballa amb un programari comptable local que no es comunica amb altres departaments.
 
-**1\. Anàlisi legal i comercial** (Escollir una opció):
+**1. Anàlisi legal i comercial** (Escollir una opció):
 
-- Tipus d’empresa:
+* **Tipus d’empresa:**
 
-[X] Societat Limitada (S.L.)  
-[ ] Societat Anònima (S.A.)  
-[ ] Altres: \_\_\_\_\_\_\_\_\_\_\_
+[ ] Societat Limitada (S.L.)
+[ ] Societat Anònima (S.A.)
+[X] Altres: Societat Col·lectiva
 
-**Justificació**:
+**Justificació:** Són dues persones que comparteixen la responsabilitat de l’empresa.
 
+* **Classificació per mida:**
 
-- Classificació per mida:
-
-[ ] Microempresa  
-[X] Petita empresa  
-[ ] Mitjana empresa  
+[ ] Microempresa
+[X] Petita empresa
+[ ] Mitjana empresa
 [ ] Gran empresa
 
-**Justificació**: 
+**Justificació:** Perquè està en el rang d’entre 10 i 49 treballadors.
 
-- Tipus de servei:
+* **Tipus de servei:**
 
-[ ] B2B  
-[X] B2C  
+[X] B2B
+[ ] B2C
 [ ] B2G
 
-**Justificació**: 
-
+**Justificació:** És una empresa que fa software per a altres empreses.
 
 ---
 
@@ -98,6 +96,11 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 1. Quines eines utilitza actualment TechNova per gestionar els seus processos?
 
 **Resposta:** 
+- RRHH utilitza fulls d’Excel per a nòmines i absències, sense traçabilitat ni control centralitzat.  
+* Vendes gestiona pressupostos i contractes per correu electrònic i documents Word, cosa que genera duplicacions i pèrdua de versions. 
+* Màrqueting no té connexió directa amb Vendes ni mètriques integrades, fet que dificulta mesurar l’impacte de les campanyes.  
+* Desenvolupament utilitza Trello per als projectes, sense integració amb contractes ni facturació.  
+* L’Administració treballa amb un programari comptable local que no es comunica amb altres departaments.
 
 2. Quins problemes podrien sorgir per utilitzar eines no integrades?
 
