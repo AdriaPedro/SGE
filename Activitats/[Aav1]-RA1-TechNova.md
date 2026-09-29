@@ -64,7 +64,7 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 
 **1. Anàlisi legal i comercial** (Escollir una opció):
 
-* **Tipus d’empresa:**
+**Tipus d’empresa:**
 
 [ ] Societat Limitada (S.L.)
 [ ] Societat Anònima (S.A.)
@@ -72,7 +72,7 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 
 **Justificació:** Són dues persones que comparteixen la responsabilitat de l’empresa.
 
-* **Classificació per mida:**
+**Classificació per mida:**
 
 [ ] Microempresa
 [X] Petita empresa
@@ -81,7 +81,7 @@ Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestr
 
 **Justificació:** Perquè està en el rang d’entre 10 i 49 treballadors.
 
-* **Tipus de servei:**
+**Tipus de servei:**
 
 [X] B2B
 [ ] B2C
@@ -118,6 +118,7 @@ ___
 4. Quines conseqüències pot tenir aquesta situació si l’empresa continua creixent? 
 
 **Resposta:** 
+  ___
   
 5. Quins processos haurien d’estar connectats per millorar l’eficiència?
 
