@@ -1,229 +1,165 @@
 # Activitat 1 - Descripció completa de TechNova S.L.
 
+## 1. Anàlisi legal i comercial
 
-## MÒDUL: Desenvolupament d'aplicacions multiplataforma
-
-RA1: Identifica sistemes de planificació de recursos empresarials i de gestió de relacions amb clients (ERP-CRM) reconeixent-ne les característiques i verificant la configuració del sistema informàtic. 
-
-## RECURSOS
-
- - Teoria RA1.
-
-## CONDICIONS DE TREBALL
-
- - Treball individual.
- - Entregar al Moodle l'enllaç del github.
- - Github:
-   - Continuar amb el repositori de l'activitat **Aav1.4**.
-   - Crear una branca (al terminal) de nom **ra1** i ubicar-se a la branca (**git checkout ra1**)
-   - Al acabar l'activitat, fusionar la branca **ra1** a la branca **main** del github.    
-
-## AVALUACIÓ
-
- - Activitat avaluable amb nota de 0 a 100.
- - Entregar l'activitat a la data indicada.
- - Treballar a la branca **ra1**.
- - Entregar en format **.md** (markdown) amb la mateixa nomenclatura que el de l'activitat actual.
-
-## ENUNCIAT
-
-**Història de l’empresa:**
-
-TechNova S.L. va ser fundada fa 8 anys a Barcelona per dos socis especialitzats en desenvolupament de programari. Van començar com una petita startup amb un comercial i dos desenvolupadors, oferint solucions digitals personalitzades per a petites empreses locals.
-
-Gràcies a una estratègia de mercat basada en l’atenció al client, la flexibilitat tècnica i el posicionament digital, TechNova ha crescut de manera sostinguda. Actualment compta amb 45 empleats, distribuïts en cinc departaments:
-
-* **RRHH** amb 4 empleats  
-   Contractació, nòmines, gestió d’absències, formació interna  
-* **Vendes** amb 6 empleats  
-   Pressupostos, contractes, seguiment de clients, gestió comercial  
-* **Màrqueting** amb 5 empleats  
-   Campanyes digitals, xarxes socials, esdeveniments, posicionament de marca  
-* **Desenvolupament** amb 25 empleats  
-   Gestió de projectes, desenvolupament de programari, manteniment, resolució d’incidències  
-* **Administració** amb 5 empleats  
-   Comptabilitat, facturació, pagaments, relació amb proveïdors
-
-**Serveis que ofereix:**
-
-TechNova està especialitzada en el desenvolupament de programari a mida per a empreses. Els seus serveis inclouen:
-
-* Consultoria tecnològica (anàlisi de necessitats i disseny de solucions digitals)  
-* Desenvolupament d’aplicacions web i mòbils  
-* Manteniment i suport tècnic post implementació
-
-**Situació actual i principals problemes operatius:**
-
-Tot i que TechNova ha crescut en nombre de clients i empleats, la seva infraestructura digital no ha evolucionat al mateix ritme. L’empresa continua utilitzant eines desconnectades i manuals per gestionar processos clau:
-
-* RRHH utilitza fulls d’Excel per a nòmines i absències, sense traçabilitat ni control centralitzat.  
-* Vendes gestiona pressupostos i contractes per correu electrònic i documents Word, cosa que genera duplicacions i pèrdua de versions.  
-* Màrqueting no té connexió directa amb Vendes ni mètriques integrades, fet que dificulta mesurar l’impacte de les campanyes.  
-* Desenvolupament utilitza Trello per als projectes, sense integració amb contractes ni facturació.  
-* L’Administració treballa amb un programari comptable local que no es comunica amb altres departaments.
-
-**1\. Anàlisi legal i comercial** (Escollir una opció):
-
-- Tipus d’empresa:
+### Tipus d’empresa:
 
 [X] Societat Limitada (S.L.)  
 [ ] Societat Anònima (S.A.)  
-[ ] Altres: \_\_\_\_\_\_\_\_\_\_\_
+[ ] Altres: Societat Col·lectiva
 
-**Justificació**:
+**Justificació:** És una empresa formada per dos socis i està constituïda com una Societat Limitada, tal com indica el nom de l’empresa, TechNova S.L.
 
-
-- Classificació per mida:
+### Classificació per mida:
 
 [ ] Microempresa  
 [X] Petita empresa  
 [ ] Mitjana empresa  
 [ ] Gran empresa
 
-**Justificació**: 
+**Justificació:** Té 45 treballadors, per tant es troba dins del rang de les petites empreses, que tenen entre 10 i 49 treballadors.
 
-- Tipus de servei:
+### Tipus de servei:
 
-[ ] B2B  
-[X] B2C  
+[X] B2B  
+[ ] B2C  
 [ ] B2G
 
-**Justificació**: 
-
-
----
-
-**2\. Preguntes de diagnòstic**
-
-1. Quines eines utilitza actualment TechNova per gestionar els seus processos?
-
-**Resposta:** 
-
-2. Quins problemes podrien sorgir per utilitzar eines no integrades?
-
-**Resposta:** 
-  
-3. Quins processos s’estan gestionant per separat en diversos departaments i podrien beneficiar-se d’una gestió integrada?  
-
-**Resposta:** 
-  
-4. Quines conseqüències pot tenir aquesta situació si l’empresa continua creixent? 
-
-**Resposta:** 
-  
-5. Quins processos haurien d’estar connectats per millorar l’eficiència?
-
-**Resposta:** 
-
+**Justificació:** És una empresa que desenvolupa software i ofereix serveis tecnològics principalment a altres empreses.
 
 ---
 
+## 2. Preguntes de diagnòstic
 
-**3\. Diagnòstic tècnic**
+### 1. Quines eines utilitza actualment TechNova per gestionar els seus processos?
 
-1. Quin model de servei al núvol seria més adequat per a TechNova?  
-     
-    [ ] IaaS  
-    [ ] PaaS  
-    [ ] SaaS  
-   
+**Resposta:**
 
-**Justificació**: 
+- RRHH utilitza fulls d'Excel per a les nòmines i les absències.
+    
+- Vendes utilitza el correu electrònic i documents Word per gestionar pressupostos i contractes.
+    
+- Màrqueting utilitza eines digitals i xarxes socials, però no estan connectades amb Vendes.
+    
+- Desenvolupament utilitza Trello per gestionar els projectes.
+    
+- Administració utilitza un programa comptable local que no està connectat amb els altres departaments.
+    
 
-2. Quina arquitectura d’ERP seria més adequada?  
-     
-    [ ] ERP de 2 capes (client-servidor)  
-    [ ] ERP de 3 capes (presentació, lògica, dades)  
-   
+### 2. Quins problemes podrien sorgir per utilitzar eines no integrades?
 
-**Justificació**: 
+**Resposta:** El que pot passar és que la informació que es vagi posant o editant no s'actualitzi a tots els llocs i acabi perdent-se o quedi desactualitzada. També pot passar que algú d'un altre departament intenti veure el treball d'algú altre i no pugui perquè els documents no estan interconnectats. Això també pot provocar errors, duplicació d'informació i pèrdua de temps.
 
----
+### 3. Quins processos s'estan gestionant per separat en diversos departaments i podrien beneficiar-se d'una gestió integrada?
 
-**4\. Alternatives estratègiques**
+**Resposta:** Alguns processos que es podrien integrar són la gestió de clients entre Vendes i Màrqueting, els contractes i projectes entre Vendes i Desenvolupament, i la facturació entre Desenvolupament i Administració. També es podria integrar la informació de RRHH per tenir les dades dels treballadors centralitzades.
 
-1. És necessari implantar un ERP complet?
+### 4. Quines conseqüències pot tenir aquesta situació si l'empresa continua creixent?
 
-    [ ] Sí  
-    [ ] No
+**Resposta:** Si l'empresa continua creixent, augmentarà la quantitat d'informació i serà més difícil gestionar-la manualment. Poden aparèixer més errors, pèrdua de documents, duplicació d'informació i problemes de comunicació entre departaments. També es podria perdre molt temps fent tasques que un sistema integrat podria automatitzar.
 
-**Justificació**: 
+### 5. Quins processos haurien d'estar connectats per millorar l'eficiència?
 
-2. Seria suficient implantar només un CRM?
-
- 	[ ] Sí  
- 	[ ] No
-
-**Justificació**: 
+**Resposta:** Haurien d'estar connectats principalment Vendes, Màrqueting, Desenvolupament i Administració. Per exemple, quan Vendes aconsegueix un nou client, aquesta informació podria passar automàticament a Desenvolupament per iniciar el projecte i a Administració per preparar la facturació. Màrqueting també podria utilitzar aquesta informació per saber quines campanyes funcionen millor.
 
 ---
 
+## 3. Diagnòstic tècnic
 
-**5\. Respon de forma argumentada:**
+### 1. Quin model de servei al núvol seria més adequat per a TechNova?
 
-1. Quin impacte tindria l’ERP en la cultura de l’empresa? 
+[ ] IaaS  
+[ ] PaaS  
+[X] SaaS
 
-**Resposta:** 
-   
-2. Quines resistències podrien sorgir i com es podrien gestionar?  
+**Justificació:** SaaS seria una bona opció perquè TechNova podria utilitzar l'ERP i el CRM directament des d'Internet sense haver d'instal·lar i mantenir tota la infraestructura. A més, facilitaria l'accés als diferents departaments i les actualitzacions del sistema.
 
-**Resposta:** 
-  
-3. Com justificaries la inversió davant la direcció?  
+### 2. Quina arquitectura d'ERP seria més adequada?
 
-**Resposta:** 
-  
+[ ] ERP de 2 capes (client-servidor)  
+[X] ERP de 3 capes (presentació, lògica, dades)
+
+**Justificació:** Una arquitectura de 3 capes permet separar la interfície, la lògica de l'aplicació i les dades. És més adequada per a una empresa amb diversos departaments perquè facilita el manteniment, la seguretat i el creixement del sistema.
+
 ---
 
-**6\. Test de seguiment – Indicadors clau (KPIs)**
+## 4. Alternatives estratègiques
 
-1. Quin indicador reflecteix millor la millora en la gestió de factures després d’implantar l’ERP?  
-     
-    [ ] Nombre de clients nous al mes  
-    [ ] Reducció d’errors en facturació (%)  
-    [ ] Temps mitjà de resposta a xarxes socials  
-    [ ] Nombre de campanyes actives  
-   
+### 1. És necessari implantar un ERP complet?
 
-**Justificació**: 
+[X] Sí  
+[ ] No
 
-2. Si l’ERP connecta Vendes amb Desenvolupament, quin KPI seria més útil per mesurar-ne l’impacte?  
-     
-    [ ] Projectes lliurats a temps (%)  
-    [ ] Nombre de reunions internes  
-    [ ] Taxa de conversió de leads  
-    [ ] Cost mitjà per campanya  
-   
+**Justificació:** Sí, perquè els problemes de TechNova no només estan relacionats amb els clients. També té problemes en RRHH, Vendes, Desenvolupament i Administració. Un ERP permetria centralitzar i connectar molts d'aquests processos.
 
-**Justificació**: 
+### 2. Seria suficient implantar només un CRM?
 
-3. Quin indicador ajuda a avaluar si RRHH gestiona millor les absències després de l’ERP?  
-     
-    [ ] Absències registrades correctament (%)  
-    [ ] Nombre d’empleats contractats  
-    [ ] Temps mitjà de formació per empleat  
-    [ ] Cost mensual de nòmines  
-   
+[ ] Sí  
+[X] No
 
-**Justificació**: 
+**Justificació:** No seria suficient perquè un CRM se centra principalment en la gestió de clients i les vendes. TechNova també necessita millorar processos com la facturació, la comptabilitat, RRHH i la gestió dels projectes. Per això seria millor combinar ERP i CRM.
 
-4. Quin KPI reflecteix millor l’eficiència comercial després d’integrar CRM i ERP?  
-     
-    [ ] Taxa de conversió de clients (%)  
-    [ ] Nombre de correus enviats  
-    [ ] Temps mitjà de càrrega del web  
-    [ ] Nombre d’incidències tècniques  
-   
+---
 
-**Justificació**: 
+## 5. Respon de forma argumentada
 
-5. Quin indicador seria útil per justificar la inversió davant la direcció?  
-     
-    [ ] Reducció d’errors, millora en lliuraments i augment de conversió  
-    [ ] Nombre d’empleats que utilitzen l’ERP  
-    [ ] Quantitat de mòduls contractats  
-    [ ] Temps dedicat a formació  
-   
+### 1. Quin impacte tindria l'ERP en la cultura de l'empresa?
 
-**Justificació**: 
+**Resposta:** L'ERP faria que els treballadors tinguessin una manera més ordenada de treballar i compartir informació. Els diferents departaments estarien més connectats i seria més fàcil consultar les dades. També es reduirien moltes tasques manuals i es podria dedicar més temps a altres activitats.
 
+### 2. Quines resistències podrien sorgir i com es podrien gestionar?
+
+**Resposta:** Alguns treballadors podrien tenir dificultats per adaptar-se al nou sistema o preferir continuar utilitzant les eines que ja coneixen. També podria haver-hi preocupació per haver d'aprendre nous programes. Per gestionar-ho es podrien fer formacions, donar temps d'adaptació i explicar els avantatges que tindrà l'ERP per als treballadors.
+
+### 3. Com justificaries la inversió davant la direcció?
+
+**Resposta:** Justificaria la inversió explicant que l'ERP permetrà reduir errors, evitar duplicacions de feina i estalviar temps. També millorarà la comunicació entre departaments i permetrà tenir la informació centralitzada. A llarg termini, això pot reduir costos i ajudar l'empresa a continuar creixent de manera més organitzada.
+
+---
+
+## 6. Test de seguiment – Indicadors clau (KPIs)
+
+### 1. Quin indicador reflecteix millor la millora en la gestió de factures després d'implantar l'ERP?
+
+[ ] Nombre de clients nous al mes  
+[X] Reducció d'errors en facturació (%)  
+[ ] Temps mitjà de resposta a xarxes socials  
+[ ] Nombre de campanyes actives
+
+**Justificació:** Aquest indicador permet comprovar si la integració de l'ERP ha reduït els errors que es produïen en la facturació.
+
+### 2. Si l'ERP connecta Vendes amb Desenvolupament, quin KPI seria més útil per mesurar-ne l'impacte?
+
+[X] Projectes lliurats a temps (%)  
+[ ] Nombre de reunions internes  
+[ ] Taxa de conversió de leads  
+[ ] Cost mitjà per campanya
+
+**Justificació:** Si Vendes i Desenvolupament estan millor connectats, la informació dels nous projectes arribarà més ràpid i es podran gestionar millor els terminis de lliurament.
+
+### 3. Quin indicador ajuda a avaluar si RRHH gestiona millor les absències després de l'ERP?
+
+[X] Absències registrades correctament (%)  
+[ ] Nombre d'empleats contractats  
+[ ] Temps mitjà de formació per empleat  
+[ ] Cost mensual de nòmines
+
+**Justificació:** Permet saber si les absències s'estan registrant correctament i si el nou sistema ha millorat la seva gestió.
+
+### 4. Quin KPI reflecteix millor l'eficiència comercial després d'integrar CRM i ERP?
+
+[X] Taxa de conversió de clients (%)  
+[ ] Nombre de correus enviats  
+[ ] Temps mitjà de càrrega del web  
+[ ] Nombre d'incidències tècniques
+
+**Justificació:** La taxa de conversió permet comprovar si l'empresa aconsegueix convertir més oportunitats comercials en clients gràcies a una millor gestió de la informació.
+
+### 5. Quin indicador seria útil per justificar la inversió davant la direcció?
+
+[X] Reducció d'errors, millora en lliuraments i augment de conversió  
+[ ] Nombre d'empleats que utilitzen l'ERP  
+[ ] Quantitat de mòduls contractats  
+[ ] Temps dedicat a formació
+
+**Justificació:** Aquests indicadors permeten veure els resultats reals de la inversió i comprovar si l'ERP ha aconseguit millorar els processos de l'empresa.
